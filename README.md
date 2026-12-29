@@ -1,6 +1,6 @@
 # Repeater Control V7
 
-A simple Android app to sign in to a **TP-Link TL-WA850RE V7.0** range extender (and similar TP-Link repeaters that use the same web interface) and change its **Wi-Fi name (SSID)** and **password** directly from your phone.
+A simple Android app to sign in to a **TP-Link TL-WA850RE ** range extender (and similar TP-Link repeaters that use the same web interface) and change its **Wi-Fi name (SSID)** and **password** directly from your phone.
 <table align="center">
   <tr>
     <th align="center">Sign In</th>
@@ -15,6 +15,14 @@ A simple Android app to sign in to a **TP-Link TL-WA850RE V7.0** range extender 
     </td>
   </tr>
 </table>
+
+## The Problem It Solves
+
+Changing the Wi-Fi name or password on a TP-Link range extender normally means opening a browser, typing the repeater's IP address, dealing with slow or awkward mobile web pages, and navigating through menus every time you want to make a small change.
+
+Also, older TP-Link repeaters don't use a simple standard login—they use a custom two-step XOR encoding over HTTP, which makes basic scripts or generic tools fail to sign in.
+
+This app gives you a fast, clean Android interface that handles the login automatically and lets you update the extender's SSID and password in seconds, without opening a browser or digging through settings. It also works across multiple TP-Link repeaters that share the same protocol just by changing the IP address.
 
 ## How We Built It
 
@@ -54,3 +62,5 @@ This app was built step by step by checking how the repeater's web page talks to
 ## Note
 
 This project was made for personal learning and easier local management of my own repeaters. If you see a `Network error` on the Sign In screen, double-check that the IP address matches your repeater and that your phone is connected to the same network.
+
+
