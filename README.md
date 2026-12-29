@@ -61,6 +61,6 @@ This app was built step by step by checking how the repeater's web page talks to
 
 ## Note
 
-This project was made for personal learning and easier local management of my own repeaters. If you see a `Network error` on the Sign In screen, double-check that the IP address matches your repeater and that your phone is connected to the same network.
-
+1. This project was made for personal learning and easier local management of my own repeaters. If you see a `Network error` on the Sign In screen, double-check that the IP address matches your repeater and that your phone is connected to the same network.
+2. Repeaters change their **IP Address** every Duration passed (its often 24 hours of working) so its better to make Their IP Static.
 
