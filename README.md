@@ -8,10 +8,10 @@ A simple Android app to sign in to a **TP-Link TL-WA850RE V7.0** range extender 
   </tr>
   <tr>
     <td align="center">
-      <img src="3240.jpg" alt="Sign In Screen" width="260" />
+      <img width="230" height="512" alt="3240" src="https://github.com/user-attachments/assets/6b185813-5a8b-4dbe-85bf-c3cc366897e5" />
     </td>
     <td align="center">
-      <img src="3242.jpg" alt="Wireless Settings Screen" width="260" />
+      <img width="230" height="512" alt="3242" src="https://github.com/user-attachments/assets/ad539a10-c195-4401-9c51-62c19c6757b0" />
     </td>
   </tr>
 </table>
